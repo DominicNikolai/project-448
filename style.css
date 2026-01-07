@@ -1,12 +1,14 @@
 body {
   background: #c2e7ed;
 }
+
 .container {
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
+
 .container:after {
   display: block;
   content: '';
