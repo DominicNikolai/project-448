@@ -26,6 +26,7 @@ body {
   -webkit-animation: 5s shift infinite;
   animation: 5s shift infinite;
 }
+
 .telescope {
   display: flex;
   align-items: center;
@@ -33,6 +34,7 @@ body {
   -webkit-animation: look 5s infinite;
   animation: look 5s infinite;
 }
+
 .eye {
   display: flex;
   align-items: center;
